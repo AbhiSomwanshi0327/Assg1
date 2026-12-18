@@ -18,4 +18,4 @@ This project help to maintaing data and store data safely and also add or remove
 
 ## Branching Strategy
 - Main: stable code
-- feature branches: individual features
+- feature branches: Login
